@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudyMate</title>
+<meta name="description" content="Calculator, planner, focus timer, flashcards, grade tools and formulas for school.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23111'/%3E%3Cpath d='M11 17c8-3 15-2 19 2v29c-5-4-12-5-19-2z' fill='%23fff'/%3E%3Cpath d='M53 17c-8-3-15-2-19 2v29c5-4 12-5 19-2z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+
+@font-face{font-family:"Cinzel Decorative";font-weight:900;src:url(data:font/woff2;base64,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) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:linear-gradient(135deg,#ffffff 0%,#ececec 40%,#c6c6c6 75%,#8e8e8e 100%) fixed;color:#111;font-family:Inter,system-ui,sans-serif;padding:28px 16px 40px;display:flex;animation:fadein .8s ease both}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){body{animation:none}}
+#sky{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.wrap{position:relative;width:min(560px,100%);margin:auto}
+header{display:flex;justify-content:center;align-items:center;gap:14px;margin-bottom:20px}
+header svg{width:52px;height:52px;flex:none}
+h1{font-family:"Cinzel Decorative",Georgia,serif;font-weight:900;font-size:clamp(1.6rem,7vw,2.2rem);background:linear-gradient(180deg,#8a8a8a,#333 45%,#000);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:rgba(255,255,255,.75);border:1px solid rgba(0,0,0,.25);border-radius:22px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.14);backdrop-filter:blur(8px)}
+.tabs{display:flex;gap:4px;padding:4px;margin-bottom:16px;border-radius:999px;background:rgba(0,0,0,.07);overflow-x:auto}
+.tabs button{flex:1;padding:8px 10px;border:0;border-radius:999px;background:none;color:#222;font:inherit;font-size:.85rem;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{background:#000;color:#fff}
+section[hidden]{display:none}
+input,select,textarea{font:inherit;color:#000;background:#fff;border:1px solid #999;border-radius:10px;padding:10px 12px;outline:0;min-width:0}
+input:focus,select:focus,textarea:focus{border-color:#000}
+button:focus-visible{outline:2px solid #000;outline-offset:2px}
+#in{width:100%;border-radius:12px;padding:14px;font:600 1.5rem ui-monospace,Menlo,Consolas,monospace;text-align:right}
+#out{min-height:1.6em;text-align:right;padding:6px 4px;font-size:.92rem;color:#444;overflow-wrap:anywhere}
+.keys{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.keys button{height:44px;border-radius:12px;border:1px solid rgba(0,0,0,.22);background:#fff;color:#000;font:inherit;font-size:.98rem;cursor:pointer;transition:transform .08s,background .15s;user-select:none}
+.keys button:hover{background:#ececec}
+.keys button:active{transform:scale(.95)}
+.keys .op{background:#e2e2e2}
+.keys .fn{background:#f2f2f2;font-size:.9rem}
+.keys .eq{background:#000;color:#fff}.keys .eq:hover{background:#333}
+#hist{list-style:none;margin-top:12px;font-size:.85rem;max-height:130px;overflow-y:auto}
+#hist button{display:block;width:100%;text-align:right;border:0;border-top:1px solid rgba(0,0,0,.1);background:none;font:inherit;color:#444;padding:5px 2px;cursor:pointer;overflow-wrap:anywhere}
+#hist button:hover{color:#000;background:rgba(0,0,0,.05)}
+.fx{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.fx b{width:34px;font-size:.9rem}
+.fx input{flex:1;font-family:ui-monospace,Menlo,Consolas,monospace}
+#graph{display:block;width:100%;height:340px;border-radius:12px;background:#fff;border:1px solid #999;touch-action:none;cursor:crosshair;margin-top:4px}
+.gbar{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:.82rem;flex-wrap:wrap}
+.gbar span{flex:1;min-width:140px;color:#333}
+.btn{padding:8px 14px;border-radius:999px;border:1px solid #000;background:#fff;color:#000;font:inherit;font-size:.82rem;cursor:pointer}
+.btn:hover{background:#000;color:#fff}
+.hint{font-size:.8rem;color:#555;margin-top:6px;line-height:1.5}
+h2{font-size:.95rem;margin:2px 0 10px;padding-bottom:8px;border-bottom:2px solid #000}
+h2:not(:first-child){margin-top:20px}
+.eqn{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;font-size:.92rem}
+.eqn input{width:66px;text-align:center}
+.result{margin-top:8px;font-size:.95rem;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}
+textarea{width:100%;resize:vertical}
+dl{display:grid;grid-template-columns:1fr auto 1fr auto;gap:8px 14px;margin-top:14px;font-size:.88rem}
+dt{color:#555}dd{font-weight:600;text-align:right;overflow-wrap:anywhere}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+label{display:flex;flex-direction:column;gap:5px;font-size:.82rem;color:#333;margin-bottom:10px}
+.row label{margin-bottom:0}
+.big{font-size:1.4rem;font-weight:700;text-align:center;padding:14px 0;overflow-wrap:anywhere}
+@media (max-width:480px){dl{grid-template-columns:1fr auto}.keys{gap:5px}.card{padding:12px}}
+.about{margin-top:16px;padding:22px}
+.about p{font-size:.94rem;line-height:1.7;color:#222}
+
+/* ---------- site layout ---------- */
+::selection{background:#3b6fd4;color:#fff}
+.flip,.flip *{-webkit-user-select:text;user-select:text}
+html{scroll-behavior:auto}
+body{display:block;padding:0;animation:none}
+.wrap{width:auto;margin:0;position:relative;min-height:100vh;display:flex;flex-direction:column}
+.top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:0;padding:10px clamp(14px,4vw,32px);background:rgba(255,255,255,.82);border-bottom:1px solid rgba(0,0,0,.18);backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#000;font:900 1.25rem "Cinzel Decorative",Georgia,serif}
+.top .brand svg{width:36px;height:36px}
+.nav{display:flex;gap:2px;overflow-x:auto;max-width:100%}
+.nav a{padding:8px 13px;border-radius:999px;color:#222;text-decoration:none;font-size:.86rem;white-space:nowrap}
+.nav a:hover{background:rgba(0,0,0,.08)}
+.nav a[aria-current=page]{background:#000;color:#fff}
+.content{flex:1;width:min(1040px,100%);margin:0 auto;padding:28px 16px 48px}
+.view{animation:rise .45s ease both}
+.view[hidden]{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.view{animation:none}.flip-in{transition:none}}
+.narrow{max-width:600px;margin:0 auto}
+.head{text-align:center;margin-bottom:22px}
+.head h2{font:900 clamp(1.5rem,5vw,2.1rem) "Cinzel Decorative",Georgia,serif;border:0;padding:0;margin:0 0 6px}
+.head p{color:#444;font-size:.95rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;align-items:start}
+input[type=checkbox]{width:19px;height:19px;padding:0;accent-color:#000;flex:none}
+.solid{padding:10px 20px;border-radius:999px;border:1px solid #000;background:#000;color:#fff;font:inherit;font-size:.9rem;cursor:pointer;text-decoration:none;display:inline-block}
+.solid:hover{background:#333}
+.line{background:rgba(255,255,255,.7);color:#000}
+.line:hover{background:#000;color:#fff}
+.bar-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.x{border:0;background:none;color:#777;font-size:1rem;cursor:pointer;padding:4px 8px;border-radius:8px}
+.x:hover{color:#c92a2a;background:rgba(0,0,0,.05)}
+.empty{color:#666;font-size:.9rem;padding:14px 0;text-align:center}
+/* home */
+.hero{text-align:center;padding:36px 0 30px}
+.hero h1{font-size:clamp(2.5rem,10vw,5rem);line-height:1.1}
+.hero p{max-width:560px;margin:14px auto 22px;font-size:1.05rem;line-height:1.6;color:#333}
+.hero .bar-row{justify-content:center}
+.today{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:14px;align-items:center;margin-bottom:18px}
+.today strong{display:block;font-size:1.5rem}
+.today span{font-size:.82rem;color:#555}
+.today div:not(:first-child){text-align:center;border-left:1px solid rgba(0,0,0,.15)}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.tool{display:block;color:#111;cursor:pointer;transition:transform .2s,border-color .2s}
+.tool:focus-visible{outline:2px solid #000;outline-offset:3px}
+.tool:hover{transform:translateY(-4px);border-color:#000}
+.tool i{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#000;color:#fff;font-style:normal;font-size:1.2rem;margin-bottom:12px}
+.tool b{display:block;margin-bottom:6px}
+.tool small{font-size:.86rem;line-height:1.55;color:#444}
+/* planner */
+.addtask{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:8px;margin-bottom:14px}
+.task{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid rgba(0,0,0,.12)}
+.task div{flex:1;min-width:0;overflow-wrap:anywhere}
+.task small{display:block;color:#666;font-size:.78rem}
+.task.done b{text-decoration:line-through;color:#777}
+.badge{font-size:.72rem;padding:3px 9px;border-radius:999px;border:1px solid #999;white-space:nowrap}
+.badge.late{border-color:#c92a2a;color:#c92a2a}
+.badge.soon{background:#000;border-color:#000;color:#fff}
+/* timer */
+.timer{text-align:center}
+.ring{position:relative;width:min(270px,78vw);margin:14px auto}
+.ring svg{display:block;width:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:7}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 3.1rem ui-monospace,Menlo,Consolas,monospace}
+.timer .bar-row{justify-content:center;margin-top:10px}
+.timer input{width:90px;text-align:center}
+.chip[aria-pressed=true]{background:#000;color:#fff}
+/* flashcards */
+.flip{perspective:1000px;margin:14px 0;cursor:pointer;border:0;background:none;width:100%;font:inherit;color:#000;display:block}
+.flip-in{position:relative;display:grid;min-height:220px;transform-style:preserve-3d;transition:transform .5s}
+.flip.on .flip-in{transform:rotateY(180deg)}
+.face{grid-area:1/1;display:grid;place-items:center;padding:26px;border-radius:18px;border:1px solid #000;background:#fff;font-size:1.2rem;line-height:1.5;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow-wrap:anywhere}
+.face.back{background:#111;color:#fff;transform:rotateY(180deg)}
+.cardlist div{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid rgba(0,0,0,.12);font-size:.88rem}
+.cardlist span{flex:1;min-width:0;overflow-wrap:anywhere}
+/* grades */
+.rows .r{display:grid;gap:6px;margin-bottom:8px;align-items:center}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}
+.wide{grid-column:1/-1}
+.rows .cls,.colhead.cls{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) 32px}
+.rows .gpa,.colhead.gpa{grid-template-columns:minmax(0,1fr) 90px 130px 80px 32px}
+.rows input,.rows select{width:100%;padding:8px}
+.colhead{display:grid;gap:6px;font-size:.74rem;color:#555;margin-bottom:6px}
+/* formulas */
+#find{width:100%;margin-bottom:18px;border-radius:999px;padding:13px 20px}
+.formulas{columns:2 340px;column-gap:18px}
+.formulas .card{break-inside:avoid;margin-bottom:18px}
+.formula{padding:9px 0;border-top:1px solid rgba(0,0,0,.12)}
+.formula small{display:block;color:#555;font-size:.78rem}
+.formula code{font:600 .95rem ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+/* about */
+.prose p{line-height:1.75;font-size:.95rem;margin-bottom:12px;color:#222}
+details{border-top:1px solid rgba(0,0,0,.15)}
+summary{list-style:none;cursor:pointer;padding:13px 0;display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:.92rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding-bottom:14px;font-size:.89rem;line-height:1.6;color:#333}
+footer{text-align:center;padding:20px 16px 28px;font-size:.8rem;color:#222}
+footer span{background:rgba(255,255,255,.75);padding:6px 14px;border-radius:999px}
+@media (max-width:700px){
+  .top{position:static}
+  .today{grid-template-columns:repeat(3,1fr)}
+  .today div:first-child{grid-column:1/-1}
+  .today div:nth-child(2){border-left:0}
+  .addtask{grid-template-columns:1fr 1fr}
+  .addtask input:first-child{grid-column:1/-1}
+  .rows .gpa,.colhead.gpa{grid-template-columns:minmax(0,1fr) 62px 92px 44px 28px;gap:4px}
+  .rows .gpa input,.rows .gpa select{padding:7px 4px;font-size:.82rem}
+}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#home"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#111"/><path d="M11 17c8-3 15-2 19 2v29c-5-4-12-5-19-2z" fill="#fff"/><path d="M53 17c-8-3-15-2-19 2v29c5-4 12-5 19-2z" fill="#fff"/></svg>StudyMate</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#home">Home</a><a href="#calculator">Calculator</a><a href="#planner">Planner</a><a href="#timer">Timer</a><a href="#flashcards">Flashcards</a><a href="#grades">Grades</a><a href="#formulas">Formulas</a><a href="#about">About</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <div class="view" id="v-home">
+      <div class="hero">
+        <h1>StudyMate</h1>
+        <p>Your homework desk in one tab. Work out problems, plan assignments, focus, review and keep an eye on your grades.</p>
+        <div class="bar-row"><a class="solid" href="#calculator">Open calculator</a><a class="solid line" href="#planner">Plan my week</a></div>
+      </div>
+      <div class="card today">
+        <div><strong id="hello">Hello</strong><span id="date"></span></div>
+        <div><strong id="s-due">0</strong><span>due within 7 days</span></div>
+        <div><strong id="s-focus">0</strong><span>focus minutes today</span></div>
+        <div><strong id="s-cards">0</strong><span>flashcards saved</span></div>
+      </div>
+      <div class="tools">
+        <div class="card tool" role="link" tabindex="0" data-go="calculator"><i>√</i><b>Calculator</b><small>Scientific keys, graphing, equation solving, statistics and unit conversion.</small></div>
+        <div class="card tool" role="link" tabindex="0" data-go="planner"><i>✓</i><b>Planner</b><small>List assignments by due date and tick them off. Scratch notes included.</small></div>
+        <div class="card tool" role="link" tabindex="0" data-go="timer"><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><b>Focus timer</b><small>Work in short blocks with breaks in between, and see today's total.</small></div>
+        <div class="card tool" role="link" tabindex="0" data-go="flashcards"><i>▤</i><b>Flashcards</b><small>Make your own decks, flip the cards and repeat the ones you miss.</small></div>
+        <div class="card tool" role="link" tabindex="0" data-go="grades"><i>A</i><b>Grade tools</b><small>Class average, GPA and the score you need on a final.</small></div>
+        <div class="card tool" role="link" tabindex="0" data-go="formulas"><i>ƒ</i><b>Formula sheet</b><small>Search algebra, geometry, trigonometry, physics, chemistry and statistics.</small></div>
+      </div>
+    </div>
+
+    <div class="view" id="v-calculator" hidden>
+      <div class="head"><h2>Calculator</h2><p>Calculate, graph, solve, summarize and convert.</p></div>
+      <div class="card narrow" id="calcCard">
+<nav class="tabs" role="tablist">
+      <button type="button" role="tab" data-tab="calc" aria-selected="true">Calculate</button>
+      <button type="button" role="tab" data-tab="plot" aria-selected="false">Graph</button>
+      <button type="button" role="tab" data-tab="solve" aria-selected="false">Solve</button>
+      <button type="button" role="tab" data-tab="stats" aria-selected="false">Stats</button>
+      <button type="button" role="tab" data-tab="convert" aria-selected="false">Convert</button>
+      
+    </nav>
+
+    <section id="calc">
+      <input id="in" type="text" autocomplete="off" spellcheck="false" aria-label="Calculation" placeholder="0">
+      <p id="out" role="status"></p>
+      <div class="keys" id="keys"></div>
+      <ul id="hist"></ul>
+    </section>
+
+    <section id="plot" hidden>
+      <div class="fx"><b style="color:#111">y₁ =</b><input class="f" data-color="#111111" value="x^2-4" spellcheck="false" aria-label="First function"></div>
+      <div class="fx"><b style="color:#1d63d8">y₂ =</b><input class="f" data-color="#1d63d8" placeholder="2x+1" spellcheck="false" aria-label="Second function"></div>
+      <div class="fx"><b style="color:#c2255c">y₃ =</b><input class="f" data-color="#c2255c" placeholder="sin(x)" spellcheck="false" aria-label="Third function"></div>
+      <canvas id="graph" aria-label="Graph"></canvas>
+      <div class="gbar"><span id="trace">Move over the graph to read points.</span><button type="button" class="btn" id="gin">Zoom in</button><button type="button" class="btn" id="gout">Zoom out</button><button type="button" class="btn" id="greset">Reset</button></div>
+      <p class="hint">Drag to move and scroll to zoom. Trig functions on the graph use radians.</p>
+    </section>
+
+    <section id="solve" hidden>
+      <h2>Linear or quadratic</h2>
+      <div class="eqn"><input id="qa" value="1" aria-label="a"> x² + <input id="qb" value="-5" aria-label="b"> x + <input id="qc" value="6" aria-label="c"> = 0</div>
+      <p class="result" id="qres"></p>
+      <h2>Two equations, two unknowns</h2>
+      <div class="eqn"><input id="a1" value="1" aria-label="first x number"> x + <input id="b1" value="1" aria-label="first y number"> y = <input id="c1" value="3" aria-label="first total"></div>
+      <div class="eqn"><input id="a2" value="1" aria-label="second x number"> x + <input id="b2" value="-1" aria-label="second y number"> y = <input id="c2" value="1" aria-label="second total"></div>
+      <p class="result" id="sres"></p>
+      <p class="hint">Boxes accept fractions such as 1/2 and roots such as √2.</p>
+    </section>
+
+    <section id="stats" hidden>
+      <label>Numbers, separated by commas, spaces or new lines<textarea id="data" rows="4">2, 4, 4, 4, 5, 5, 7, 9</textarea></label>
+      <dl id="statres"></dl>
+      <p class="hint" id="statnote"></p>
+    </section>
+
+    <section id="convert" hidden>
+      <label>Type<select id="kind"></select></label>
+      <div class="row"><label>From<select id="from"></select></label><label>To<select id="to"></select></label></div>
+      <label>Value<input id="val" value="1" inputmode="decimal"></label>
+      <p class="big" id="conv"></p>
+    </section>
+
+    
+      </div>
+    </div>
+
+    <div class="view" id="v-planner" hidden>
+      <div class="head"><h2>Planner</h2><p>What's due, and when.</p></div>
+      <div class="card">
+        <form class="addtask" id="addtask" autocomplete="off">
+          <input id="t-name" placeholder="Assignment" aria-label="Assignment" maxlength="120" required>
+          <input id="t-class" placeholder="Class" aria-label="Class" maxlength="40">
+          <input id="t-date" type="date" aria-label="Due date">
+          <button class="solid" type="submit">Add</button>
+        </form>
+        <div id="tasks"></div>
+        <div class="bar-row"><button type="button" class="btn" id="cleardone">Remove finished</button></div>
+      </div>
+      <div class="card" style="margin-top:18px">
+        <h2>Scratch notes</h2>
+        <textarea id="notes" rows="6" placeholder="Anything you want to remember" aria-label="Scratch notes"></textarea>
+        <p class="hint">Saved in this browser as you type.</p>
+      </div>
+    </div>
+
+    <div class="view" id="v-timer" hidden>
+      <div class="head"><h2>Focus timer</h2><p>One block of work at a time.</p></div>
+      <div class="card narrow timer">
+        <div class="bar-row">
+          <button type="button" class="btn chip" data-min="25" data-kind="focus" aria-pressed="true">Focus 25</button>
+          <button type="button" class="btn chip" data-min="5" data-kind="break" aria-pressed="false">Short break 5</button>
+          <button type="button" class="btn chip" data-min="15" data-kind="break" aria-pressed="false">Long break 15</button>
+        </div>
+        <div class="ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" stroke="#ddd"/><circle id="arc" cx="60" cy="60" r="54" stroke="#000" stroke-linecap="round" stroke-dasharray="339.292"/></svg><b id="clock">25:00</b></div>
+        <p id="t-msg" role="status">Ready when you are.</p>
+        <div class="bar-row"><button type="button" class="solid" id="go">Start</button><button type="button" class="solid line" id="reset">Reset</button></div>
+        <div class="bar-row"><label for="custom" style="margin:0;flex-direction:row;align-items:center">Custom minutes</label><input id="custom" type="number" min="1" max="180" placeholder="40"><button type="button" class="btn" id="setcustom">Set</button></div>
+        <p class="hint" id="t-total"></p>
+      </div>
+    </div>
+
+    <div class="view" id="v-flashcards" hidden>
+      <div class="head"><h2>Flashcards</h2><p>Press the card, or the space bar, to flip it.</p></div>
+      <div class="cols">
+        <div class="card">
+          <div class="bar-row"><select id="deck" aria-label="Deck" style="flex:1"></select><button type="button" class="btn" id="deldeck">Delete deck</button></div>
+          <button type="button" class="flip" id="flip" aria-live="polite"><span class="flip-in"><span class="face front" id="front"></span><span class="face back" id="back"></span></span></button>
+          <div class="bar-row" style="justify-content:center"><button type="button" class="solid line" id="again">Again</button><button type="button" class="solid" id="gotit">Got it</button><button type="button" class="btn" id="restart">Shuffle and restart</button></div>
+          <p class="hint" id="progress" style="text-align:center"></p>
+        </div>
+        <div class="card">
+          <h2>New deck</h2>
+          <form class="bar-row" id="newdeck" autocomplete="off"><input id="deckname" placeholder="Deck name" aria-label="Deck name" maxlength="40" required style="flex:1"><button class="solid" type="submit">Create</button></form>
+          <h2>Add a card</h2>
+          <form id="newcard" autocomplete="off">
+            <label>Front<input id="c-front" maxlength="300" required></label>
+            <label>Back<input id="c-back" maxlength="300" required></label>
+            <button class="solid" type="submit">Add card</button>
+          </form>
+          <h2>Cards in this deck</h2>
+          <div class="cardlist" id="cardlist"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="view" id="v-grades" hidden>
+      <div class="head"><h2>Grade tools</h2><p>Schools use different scales, so check yours.</p></div>
+      <div class="cols two">
+        <div class="card">
+<section id="grade">
+      <h2>What do I need on the final?</h2>
+      <label>My grade now (%)<input id="now" value="85" inputmode="decimal"></label>
+      <label>The final is worth (% of the class)<input id="weight" value="20" inputmode="decimal"></label>
+      <label>Grade I want in the class (%)<input id="goal" value="90" inputmode="decimal"></label>
+      <p class="big" id="need"></p>
+      <p class="hint" id="neednote"></p>
+    </section>
+        </div>
+        <div class="card rows">
+          <h2>Class grade</h2>
+          <div class="colhead cls"><span>Category</span><span>Score %</span><span>Weight %</span><span></span></div>
+          <div id="classrows"></div>
+          <button type="button" class="btn" id="addclass">Add category</button>
+          <p class="big" id="classres"></p><p class="hint" id="classnote"></p>
+        </div>
+        <div class="card rows wide">
+          <h2>GPA</h2>
+          <div class="colhead gpa"><span>Class</span><span>Grade</span><span>Level</span><span>Credits</span><span></span></div>
+          <div id="gparows"></div>
+          <button type="button" class="btn" id="addgpa">Add class</button>
+          <p class="big" id="gpares"></p><p class="hint">Weighted adds 0.5 for honors and 1.0 for AP or IB.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="view" id="v-formulas" hidden>
+      <div class="head"><h2>Formula sheet</h2><p>Type to search.</p></div>
+      <input id="find" type="search" placeholder="Search, for example: circle, energy, slope" aria-label="Search formulas">
+      <div class="formulas" id="formulas"></div>
+      <p class="empty" id="nothing" hidden>No formula matches that.</p>
+    </div>
+
+    <div class="view" id="v-about" hidden>
+      <div class="head"><h2>About StudyMate</h2></div>
+      <div class="cols">
+        <div class="card prose">
+          <h2>Why StudyMate is good</h2>
+          <p>StudyMate puts the tools a school day asks for in one place. A problem you are stuck on, a due date you don't want to forget and a test you need to review for can all be handled without hunting through five different apps.</p>
+          <p>The calculator goes well past basic arithmetic, with graphing, equation solving, statistics and unit conversion. The planner keeps the nearest deadline at the top, the timer breaks long study sessions into manageable blocks, and flashcards bring back the ones you missed until you get them.</p>
+          <p>It is also simple to trust. The whole site is a single file that works without an internet connection. There is no account to make, there are no ads, and what you type stays in your own browser.</p>
+        </div>
+        <div class="card">
+          <h2>FAQ</h2>
+          <details><summary>Where is my work saved?</summary><p>In this browser on this device. Clearing your browser data erases it, and it does not copy itself to other devices.</p></details>
+          <details><summary>Does it work offline?</summary><p>Yes. Once you have the file, you can open it without a connection.</p></details>
+          <details><summary>Can I use it on a test?</summary><p>Only if your teacher says so. Many tests allow certain calculators only.</p></details>
+          <details><summary>Why do trig answers look wrong?</summary><p>Check the DEG or RAD key on the calculator. Graphs always use radians.</p></details>
+          <details><summary>How does % work?</summary><p>It divides by 100, so 50% × 80 gives 40.</p></details>
+          <details><summary>Will the timer keep running if I switch tabs?</summary><p>Yes. It counts from the clock, so it stays accurate. Keep the page open.</p></details>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer><span>StudyMate · made for homework</span></footer>
+</div>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+
+/* ---------- Math reader. Builds a function from text; never uses eval. ---------- */
+const state = { deg: true, ans: 0 };
+const WORDS = /^(asin|acos|atan|sin|cos|tan|sqrt|cbrt|abs|log|ln|pi|ans|x|e)/i;
+
+function factorial(n) {
+  if (n < 0 || !Number.isInteger(n)) return NaN;
+  if (n > 170) return Infinity;
+  let r = 1;
+  for (let k = 2; k <= n; k++) r *= k;
+  return r;
+}
+const clean = (v) => (Math.abs(v) < 1e-12 ? 0 : v);
+
+function compile(text, { variable = false, radians = false } = {}) {
+  const tokens = [];
+  let s = text.replace(/\s+/g, "");
+  while (s) {
+    let m;
+    if ((m = s.match(/^(\d+(\.\d*)?|\.\d+)/))) tokens.push({ num: Number(m[0]) });
+    else if ((m = s.match(WORDS))) tokens.push({ t: m[0].toLowerCase() });
+    else { m = [s[0]]; tokens.push({ t: { "−": "-", "×": "*", "·": "*", "÷": "/" }[s[0]] || s[0] }); }
+    s = s.slice(m[0].length);
+  }
+  let i = 0;
+  const peek = () => (tokens[i] ? tokens[i].t : undefined);
+  const eat = (t) => (peek() === t ? (i++, true) : false);
+  const fail = () => { throw new Error("Check the problem"); };
+  const useDeg = () => !radians && state.deg;
+  const toRad = (a) => (useDeg() ? a * Math.PI / 180 : a);
+  const fromRad = (a) => (useDeg() ? a * 180 / Math.PI : a);
+  const FUNCS = {
+    sin: (a) => clean(Math.sin(toRad(a))),
+    cos: (a) => clean(Math.cos(toRad(a))),
+    tan: (a) => (Math.abs(Math.cos(toRad(a))) < 1e-12 ? Infinity : clean(Math.tan(toRad(a)))),
+    asin: (a) => fromRad(Math.asin(a)),
+    acos: (a) => fromRad(Math.acos(a)),
+    atan: (a) => fromRad(Math.atan(a)),
+    ln: Math.log, log: Math.log10, sqrt: Math.sqrt, "√": Math.sqrt, cbrt: Math.cbrt, "∛": Math.cbrt, abs: Math.abs
+  };
+
+  function sum() {
+    let v = product();
+    for (;;) {
+      const a = v;
+      if (eat("+")) { const b = product(); v = (x) => a(x) + b(x); }
+      else if (eat("-")) { const b = product(); v = (x) => a(x) - b(x); }
+      else return v;
+    }
+  }
+  function product() {
+    let v = unary();
+    for (;;) {
+      const a = v, t = peek();
+      if (eat("*")) { const b = unary(); v = (x) => a(x) * b(x); }
+      else if (eat("/")) { const b = unary(); v = (x) => a(x) / b(x); }
+      else if (t === "(" || t === "π" || t === "√" || t === "∛" || (t && WORDS.test(t))) { const b = unary(); v = (x) => a(x) * b(x); }
+      else return v;
+    }
+  }
+  function unary() {
+    if (eat("-")) { const a = unary(); return (x) => -a(x); }
+    if (eat("+")) return unary();
+    return power();
+  }
+  function power() {
+    const base = postfix();
+    if (!eat("^")) return base;
+    const exp = unary();
+    return (x) => Math.pow(base(x), exp(x));
+  }
+  function postfix() {
+    let v = primary();
+    for (;;) {
+      const a = v;
+      if (eat("!")) v = (x) => factorial(a(x));
+      else if (eat("%")) v = (x) => a(x) / 100;
+      else if (eat("²")) v = (x) => a(x) ** 2;
+      else if (eat("³")) v = (x) => a(x) ** 3;
+      else return v;
+    }
+  }
+  function group() {
+    const v = sum();
+    if (!eat(")") && i < tokens.length) fail(); /* a missing last bracket is filled in */
+    return v;
+  }
+  function primary() {
+    const tk = tokens[i++];
+    if (!tk) fail();
+    if (tk.num !== undefined) return () => tk.num;
+    const t = tk.t;
+    if (t === "(") return group();
+    if (t === "π" || t === "pi") return () => Math.PI;
+    if (t === "e") return () => Math.E;
+    if (t === "ans") return () => state.ans;
+    if (t === "x" && variable) return (x) => x;
+    if (Object.hasOwn(FUNCS, t)) {
+      const f = FUNCS[t];
+      const a = eat("(") ? group() : postfix();
+      return (x) => f(a(x));
+    }
+    return fail();
+  }
+
+  if (!tokens.length) fail();
+  const result = sum();
+  if (i < tokens.length) fail();
+  return result;
+}
+
+function solve(text) {
+  const v = compile(text)(0);
+  if (Number.isNaN(v)) throw new Error("No real answer");
+  if (!Number.isFinite(v)) throw new Error("Undefined or too large (check for dividing by zero)");
+  return v;
+}
+
+function format(v) {
+  if (v === 0) return "0";
+  const size = Math.abs(v);
+  if (size >= 1e12 || size < 1e-9) {
+    const [m, p] = v.toExponential(10).split("e");
+    return "(" + parseFloat(m) + "×10^" + Number(p) + ")";
+  }
+  return String(parseFloat(v.toPrecision(12)));
+}
+
+/* Closest simple fraction, only when it is an exact match to about 10 digits */
+function fraction(v) {
+  if (!Number.isFinite(v) || Number.isInteger(parseFloat(v.toPrecision(12))) || Math.abs(v) > 1e6) return "";
+  let h = 1, k = 0, h2 = 0, k2 = 1, r = Math.abs(v);
+  for (let n = 0; n < 24; n++) {
+    const a = Math.floor(r);
+    [h, h2] = [a * h + h2, h];
+    [k, k2] = [a * k + k2, k];
+    if (k > 10000) return "";
+    if (Math.abs(Math.abs(v) - h / k) < 1e-11 * Math.max(1, Math.abs(v))) break;
+    if (r === a) break;
+    r = 1 / (r - a);
+  }
+  if (k < 2 || k > 10000 || Math.abs(Math.abs(v) - h / k) > 1e-10) return "";
+  const sign = v < 0 ? "−" : "";
+  const mixed = h > k ? " = " + sign + Math.floor(h / k) + " " + (h % k) + "/" + k : "";
+  return sign + h + "/" + k + mixed;
+}
+
+/* ---------- Calculator tab ---------- */
+const input = $("in"), out = $("out"), hist = $("hist");
+let answered = false;
+const CONTINUES = ["+", "-", "−", "*", "×", "/", "÷", "^", "^2", "%", "!"];
+
+function equals() {
+  const problem = input.value.trim();
+  if (!problem) return;
+  try {
+    const v = solve(problem);
+    state.ans = v;
+    input.value = format(v);
+    const frac = fraction(v);
+    out.textContent = problem + (frac ? "  ·  fraction: " + frac : " =");
+    const li = document.createElement("li"), b = document.createElement("button");
+    b.type = "button";
+    b.textContent = problem + " = " + format(v);
+    b.title = "Use this problem again";
+    b.addEventListener("click", () => { input.value = problem; answered = false; input.focus(); });
+    li.appendChild(b);
+    hist.prepend(li);
+    while (hist.children.length > 20) hist.lastChild.remove();
+    answered = true;
+  } catch (e) { out.textContent = e.message; }
+}
+
+/* After an answer, an operator carries on from it and anything else starts over */
+function carry(next) {
+  if (!answered) return;
+  input.value = CONTINUES.includes(next) ? "Ans" : "";
+  answered = false;
+}
+
+function insert(str) {
+  carry(str);
+  const a = input.selectionStart ?? input.value.length, b = input.selectionEnd ?? a;
+  input.setRangeText(str, a, b, "end");
+}
+
+function press(key) {
+  if (key === "=") return equals();
+  if (key === "C") { input.value = ""; out.textContent = ""; answered = false; return; }
+  if (key === "⌫") {
+    answered = false;
+    input.value = input.value.replace(/(Ans|asin\(|acos\(|atan\(|sin\(|cos\(|tan\(|log\(|ln\(|abs\(|.)$/, "");
+    return;
+  }
+  const map = { "x²": "^2", "xʸ": "^", "x!": "!", "√": "√(", "∛": "∛(", "sin": "sin(", "cos": "cos(", "tan": "tan(", "sin⁻¹": "asin(", "cos⁻¹": "acos(", "tan⁻¹": "atan(", "ln": "ln(", "log": "log(", "|x|": "abs(" };
+  insert(map[key] || key);
+}
+
+const LAYOUT = [
+  "DEG", "sin", "cos", "tan", "|x|",
+  "x!", "sin⁻¹", "cos⁻¹", "tan⁻¹", "e",
+  "π", "ln", "log", "√", "∛",
+  "C", "(", ")", "%", "⌫",
+  "7", "8", "9", "÷", "x²",
+  "4", "5", "6", "×", "xʸ",
+  "1", "2", "3", "−", "Ans",
+  "0", ".", "+", "="
+];
+LAYOUT.forEach((k) => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.textContent = k;
+  b.className = k === "=" ? "eq" : /^[0-9.]$/.test(k) ? "" : ["+", "−", "×", "÷", "C", "⌫", "(", ")", "%"].includes(k) ? "op" : "fn";
+  if (k === "=") b.style.gridColumn = "span 2";
+  if (k === "DEG") {
+    b.id = "mode";
+    b.title = "Switch between degrees and radians";
+    b.addEventListener("click", () => { state.deg = !state.deg; b.textContent = state.deg ? "DEG" : "RAD"; });
+  } else b.addEventListener("click", () => press(k));
+  $("keys").appendChild(b);
+});
+
+input.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" || e.key === "=") { e.preventDefault(); equals(); }
+  else if (e.key === "Escape") press("C");
+  else if (["ArrowLeft", "ArrowRight", "Home", "End", "Backspace", "Delete"].includes(e.key)) answered = false;
+});
+input.addEventListener("beforeinput", (e) => { if (e.data) carry(e.data); });
+input.addEventListener("pointerdown", () => (answered = false));
+
+/* ---------- Graph tab ---------- */
+const cv = $("graph"), g = cv.getContext("2d");
+const view = { cx: 0, cy: 0, scale: 30 };
+let fns = [], size = { w: 0, h: 0 }, drag = null;
+
+function readFunctions() {
+  fns = [];
+  document.querySelectorAll(".f").forEach((el) => {
+    let f = null;
+    el.style.borderColor = "";
+    if (el.value.trim()) {
+      try { f = compile(el.value.replace(/^\s*y\s*=/i, ""), { variable: true, radians: true }); }
+      catch (e) { el.style.borderColor = "#c92a2a"; }
+    }
+    fns.push({ f, color: el.dataset.color });
+  });
+}
+const px = (x) => size.w / 2 + (x - view.cx) * view.scale;
+const py = (y) => size.h / 2 - (y - view.cy) * view.scale;
+const ux = (p) => view.cx + (p - size.w / 2) / view.scale;
+const uy = (p) => view.cy - (p - size.h / 2) / view.scale;
+
+function draw() {
+  const dpr = window.devicePixelRatio || 1;
+  size = { w: cv.clientWidth, h: cv.clientHeight };
+  if (!size.w) return;
+  cv.width = size.w * dpr; cv.height = size.h * dpr;
+  g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const rough = 55 / view.scale, pow = Math.pow(10, Math.floor(Math.log10(rough)));
+  const step = [1, 2, 5, 10].map((m) => m * pow).find((s) => s >= rough);
+  g.font = "11px system-ui"; g.lineWidth = 1;
+  const line = (x1, y1, x2, y2, c) => { g.strokeStyle = c; g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke(); };
+  const label = (v) => String(parseFloat(v.toPrecision(10)));
+  for (let x = Math.ceil(ux(0) / step) * step; x <= ux(size.w); x += step) {
+    line(px(x), 0, px(x), size.h, "#e6e6e6");
+    g.fillStyle = "#777"; if (Math.abs(x) > step / 2) g.fillText(label(x), px(x) + 3, Math.min(size.h - 4, Math.max(12, py(0) + 13)));
+  }
+  for (let y = Math.ceil(uy(size.h) / step) * step; y <= uy(0); y += step) {
+    line(0, py(y), size.w, py(y), "#e6e6e6");
+    g.fillStyle = "#777"; if (Math.abs(y) > step / 2) g.fillText(label(y), Math.min(size.w - 34, Math.max(4, px(0) + 4)), py(y) - 3);
+  }
+  line(px(0), 0, px(0), size.h, "#888"); line(0, py(0), size.w, py(0), "#888");
+  for (const { f, color } of fns) {
+    if (!f) continue;
+    g.strokeStyle = color; g.lineWidth = 2; g.beginPath();
+    let last = null;
+    for (let i = 0; i <= size.w; i += .5) {
+      const y = f(ux(i));
+      if (!Number.isFinite(y)) { last = null; continue; }
+      const p = Math.max(-1e5, Math.min(1e5, py(y)));
+      if (last === null || Math.abs(p - last) > size.h) g.moveTo(i, p); else g.lineTo(i, p);
+      last = p;
+    }
+    g.stroke();
+  }
+}
+function zoom(by) { view.scale = Math.max(.05, Math.min(5000, view.scale * by)); draw(); }
+$("gin").addEventListener("click", () => zoom(1.4));
+$("gout").addEventListener("click", () => zoom(1 / 1.4));
+$("greset").addEventListener("click", () => { Object.assign(view, { cx: 0, cy: 0, scale: 30 }); draw(); });
+cv.addEventListener("wheel", (e) => { e.preventDefault(); zoom(e.deltaY < 0 ? 1.15 : 1 / 1.15); }, { passive: false });
+cv.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY }; cv.setPointerCapture(e.pointerId); });
+cv.addEventListener("pointerup", () => (drag = null));
+cv.addEventListener("pointercancel", () => (drag = null));
+cv.addEventListener("pointermove", (e) => {
+  if (drag) {
+    view.cx -= (e.clientX - drag.x) / view.scale; view.cy += (e.clientY - drag.y) / view.scale;
+    drag = { x: e.clientX, y: e.clientY }; draw();
+    return;
+  }
+  const x = ux(e.clientX - cv.getBoundingClientRect().left - cv.clientLeft);
+  const parts = ["x = " + x.toFixed(3)];
+  fns.forEach(({ f }, i) => { if (f) { const y = f(x); parts.push("y" + "₁₂₃"[i] + " = " + (Number.isFinite(y) ? y.toFixed(3) : "undefined")); } });
+  $("trace").textContent = parts.join("   ");
+});
+document.querySelectorAll(".f").forEach((el) => el.addEventListener("input", () => { readFunctions(); draw(); }));
+addEventListener("resize", () => { if (!$("plot").hidden) draw(); });
+
+/* ---------- Solve tab ---------- */
+const num = (id) => solve($(id).value || "0");
+const nice = (v) => { const f = fraction(v); return format(v) + (f ? "  (" + f.split(" = ")[0] + ")" : ""); };
+
+function quadratic() {
+  try {
+    const a = num("qa"), b = num("qb"), c = num("qc");
+    let text;
+    if (a === 0) {
+      if (b === 0) text = c === 0 ? "Every x works." : "No solution.";
+      else text = "x = " + nice(clean(-c / b));
+    } else {
+      const d = clean(b * b - 4 * a * c), mid = clean(-b / (2 * a));
+      if (d > 0) {
+        /* this form keeps accuracy when b is much bigger than a and c */
+        const q = -(b + (b < 0 ? -1 : 1) * Math.sqrt(d)) / 2;
+        const roots = [q / a, c / q].map(clean).sort((m, n) => n - m);
+        text = "x = " + nice(roots[0]) + "\nx = " + nice(roots[1]);
+      } else if (d === 0) text = "x = " + nice(mid) + "  (one repeated answer)";
+      else {
+        const im = format(Math.sqrt(-d) / Math.abs(2 * a));
+        text = "No real answers.\nx = " + format(mid) + " ± " + im + "i";
+      }
+      text += "\nDiscriminant: " + format(d) + "\nVertex: (" + format(mid) + ", " + format(clean(c - b * b / (4 * a))) + ")";
+    }
+    $("qres").textContent = text;
+  } catch (e) { $("qres").textContent = "Fill each box with a number."; }
+}
+function system() {
+  try {
+    const [a1, b1, c1, a2, b2, c2] = ["a1", "b1", "c1", "a2", "b2", "c2"].map(num);
+    const det = a1 * b2 - a2 * b1;
+    let text;
+    if (Math.abs(det) > 1e-12) text = "x = " + nice(clean((c1 * b2 - c2 * b1) / det)) + "\ny = " + nice(clean((a1 * c2 - a2 * c1) / det));
+    else if ((!a1 && !b1 && c1) || (!a2 && !b2 && c2)) text = "No solution.";
+    else if (Math.abs(a1 * c2 - a2 * c1) < 1e-12 && Math.abs(b1 * c2 - b2 * c1) < 1e-12) text = "Infinitely many solutions (the two lines are the same).";
+    else text = "No solution (the lines are parallel).";
+    $("sres").textContent = text;
+  } catch (e) { $("sres").textContent = "Fill each box with a number."; }
+}
+["qa", "qb", "qc"].forEach((id) => $(id).addEventListener("input", quadratic));
+["a1", "b1", "c1", "a2", "b2", "c2"].forEach((id) => $(id).addEventListener("input", system));
+
+/* ---------- Stats tab ---------- */
+const median = (a) => (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2);
+function stats() {
+  const words = $("data").value.split(/[\s,;]+/).filter(Boolean);
+  const bad = words.filter((w) => !Number.isFinite(Number(w)));
+  const a = words.map(Number).filter(Number.isFinite).sort((m, n) => m - n);
+  const box = $("statres");
+  box.textContent = "";
+  $("statnote").textContent = bad.length ? "Skipped (not numbers): " + bad.join(", ") : "";
+  const n = a.length;
+  if (!n) return;
+  const total = a.reduce((s, v) => s + v, 0), mean = total / n;
+  const sq = a.reduce((s, v) => s + (v - mean) ** 2, 0);
+  const counts = new Map();
+  a.forEach((v) => counts.set(v, (counts.get(v) || 0) + 1));
+  const top = Math.max(...counts.values());
+  const modes = top > 1 ? [...counts].filter(([, c]) => c === top).map(([v]) => v) : [];
+  const q1 = n > 1 ? median(a.slice(0, Math.floor(n / 2))) : a[0];
+  const q3 = n > 1 ? median(a.slice(Math.ceil(n / 2))) : a[0];
+  [["Count", n], ["Sum", total], ["Mean", mean], ["Median", median(a)],
+   ["Mode", modes.length ? modes.map(format).join(", ") : "none"], ["Range", a[n - 1] - a[0]],
+   ["Smallest", a[0]], ["Largest", a[n - 1]], ["Q1", q1], ["Q3", q3],
+   ["IQR", q3 - q1], ["Std dev (sample)", n > 1 ? Math.sqrt(sq / (n - 1)) : "needs 2"],
+   ["Std dev (population)", Math.sqrt(sq / n)]].forEach(([name, v]) => {
+    const dt = document.createElement("dt"), dd = document.createElement("dd");
+    dt.textContent = name;
+    dd.textContent = typeof v === "number" ? format(v) : v;
+    box.append(dt, dd);
+  });
+  $("statnote").textContent += (bad.length ? ". " : "") + "Q1 and Q3 are the medians of the lower and upper halves.";
+}
+$("data").addEventListener("input", stats);
+
+/* ---------- Convert tab ---------- */
+const UNITS = {
+  Length: { millimeters: .001, centimeters: .01, meters: 1, kilometers: 1000, inches: .0254, feet: .3048, yards: .9144, miles: 1609.344 },
+  "Mass and weight": { milligrams: .001, grams: 1, kilograms: 1000, ounces: 28.349523125, pounds: 453.59237 },
+  Temperature: { Celsius: 1, Fahrenheit: 1, Kelvin: 1 },
+  "Volume (US)": { milliliters: .001, liters: 1, teaspoons: .00492892159375, tablespoons: .01478676478125, cups: .2365882365, pints: .473176473, quarts: .946352946, gallons: 3.785411784 },
+  Time: { seconds: 1, minutes: 60, hours: 3600, days: 86400, weeks: 604800 },
+  Speed: { "meters per second": 1, "kilometers per hour": 1 / 3.6, "miles per hour": .44704, knots: 1852 / 3600 }
+};
+const fill = (sel, list, pick) => { sel.textContent = ""; list.forEach((v) => sel.add(new Option(v, v))); sel.selectedIndex = pick; };
+function temperature(v, a, b) {
+  const c = a === "Celsius" ? v : a === "Fahrenheit" ? (v - 32) * 5 / 9 : v - 273.15;
+  return b === "Celsius" ? c : b === "Fahrenheit" ? c * 9 / 5 + 32 : c + 273.15;
+}
+function convert() {
+  try {
+    const kind = $("kind").value, a = $("from").value, b = $("to").value, v = num("val");
+    const r = kind === "Temperature" ? temperature(v, a, b) : v * UNITS[kind][a] / UNITS[kind][b];
+    $("conv").textContent = format(v) + " " + a + " = " + format(clean(r)) + " " + b;
+  } catch (e) { $("conv").textContent = "Type a number."; }
+}
+function setKind() {
+  const list = Object.keys(UNITS[$("kind").value]);
+  fill($("from"), list, 0); fill($("to"), list, 1); convert();
+}
+fill($("kind"), Object.keys(UNITS), 0);
+$("kind").addEventListener("change", setKind);
+["from", "to"].forEach((id) => $(id).addEventListener("change", convert));
+$("val").addEventListener("input", convert);
+
+/* ---------- Grades tab ---------- */
+function grade() {
+  try {
+    const now = num("now"), w = num("weight") / 100, goal = num("goal");
+    if (!(w > 0 && w <= 1)) { $("need").textContent = ""; $("neednote").textContent = "The final's weight must be between 1 and 100."; return; }
+    const need = (goal - now * (1 - w)) / w;
+    $("need").textContent = "You need " + parseFloat(need.toFixed(2)) + "% on the final";
+    $("neednote").textContent = need > 100 ? "That is above 100%, so it takes extra credit." : need <= 0 ? "You already have it, even with a 0 on the final." : "This assumes the rest of your grade stays as it is now.";
+  } catch (e) { $("need").textContent = ""; $("neednote").textContent = "Fill each box with a number."; }
+}
+["now", "weight", "goal"].forEach((id) => $(id).addEventListener("input", grade));
+
+
+/* ---------- The rest of the site ---------- */
+(() => {
+  const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+  const memory = {};
+  const read = (key, fallback) => { try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch (e) { return memory[key] ?? fallback; } };
+  const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { memory[key] = value; } };
+  const dayKey = (d = new Date()) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+
+  /* Planner */
+  let tasks = read("studymate-tasks", []);
+  const daysUntil = (iso) => { const [y, m, d] = iso.split("-").map(Number); const now = new Date(); return Math.round((new Date(y, m - 1, d) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 86400000); };
+  function renderTasks() {
+    const box = $("tasks");
+    box.textContent = "";
+    const order = [...tasks].sort((a, b) => a.done - b.done || (a.due || "9999").localeCompare(b.due || "9999"));
+    if (!order.length) box.append(el("p", { className: "empty", textContent: "Nothing yet. Add your first assignment above." }));
+    order.forEach((t) => {
+      const check = el("input", { type: "checkbox", checked: t.done, ariaLabel: "Finished: " + t.name });
+      check.addEventListener("change", () => { t.done = check.checked; saveTasks(); });
+      const row = el("div", { className: "task" + (t.done ? " done" : "") }, check, el("div", {}, el("b", { textContent: t.name }), el("small", { textContent: t.cls || "" })));
+      if (t.due && !t.done) {
+        const n = daysUntil(t.due);
+        const text = n < 0 ? "Overdue" : n === 0 ? "Due today" : n === 1 ? "Tomorrow" : "In " + n + " days";
+        row.append(el("span", { className: "badge" + (n < 0 ? " late" : n <= 1 ? " soon" : ""), textContent: text }));
+      }
+      const del = el("button", { type: "button", className: "x", textContent: "✕", title: "Delete" });
+      del.addEventListener("click", () => { tasks = tasks.filter((other) => other !== t); saveTasks(); });
+      row.append(del);
+      box.append(row);
+    });
+  }
+  function saveTasks() { write("studymate-tasks", tasks); renderTasks(); }
+  $("addtask").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = $("t-name").value.trim();
+    if (!name) return;
+    tasks.push({ name, cls: $("t-class").value.trim(), due: $("t-date").value, done: false });
+    e.target.reset();
+    saveTasks();
+  });
+  $("cleardone").addEventListener("click", () => { tasks = tasks.filter((t) => !t.done); saveTasks(); });
+  $("notes").value = read("studymate-notes", "");
+  $("notes").addEventListener("input", () => write("studymate-notes", $("notes").value));
+
+  /* Focus timer. Counts from the clock so a background tab stays accurate. */
+  const timer = { total: 1500, left: 1500, end: 0, id: 0, kind: "focus" };
+  const mmss = (s) => String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+  let sessions = read("studymate-focus", {});
+  const today = () => sessions[dayKey()] || { count: 0, minutes: 0 };
+  function paint() {
+    $("clock").textContent = mmss(timer.left);
+    $("arc").style.strokeDashoffset = 339.292 * (1 - timer.left / timer.total);
+    $("go").textContent = timer.id ? "Pause" : timer.left < timer.total && timer.left > 0 ? "Resume" : "Start";
+    document.title = timer.id ? mmss(timer.left) + " · StudyMate" : "StudyMate";
+    $("t-total").textContent = "Today: " + today().count + " focus blocks, " + today().minutes + " minutes.";
+  }
+  function stopTimer() { clearInterval(timer.id); timer.id = 0; }
+  let audio = null;
+  function unlockSound() { try { audio = audio || new (window.AudioContext || window.webkitAudioContext)(); audio.resume(); } catch (e) {} }
+  function beep() {
+    try {
+      [0, .35, .7].forEach((at) => {
+        const o = audio.createOscillator(), g2 = audio.createGain();
+        o.frequency.value = 880; g2.gain.value = .12;
+        o.connect(g2); g2.connect(audio.destination);
+        o.start(audio.currentTime + at); o.stop(audio.currentTime + at + .2);
+      });
+    } catch (e) {}
+  }
+  function tick() {
+    timer.left = Math.max(0, Math.ceil((timer.end - Date.now()) / 1000));
+    if (!timer.left) {
+      stopTimer(); beep();
+      if (timer.kind === "focus") {
+        const t = today();
+        sessions[dayKey()] = { count: t.count + 1, minutes: t.minutes + Math.round(timer.total / 60) };
+        write("studymate-focus", sessions);
+        $("t-msg").textContent = "Nice work. Time for a break.";
+      } else $("t-msg").textContent = "Break's over. Back to it.";
+    }
+    paint();
+  }
+  function setTimer(minutes, kind) { stopTimer(); Object.assign(timer, { total: minutes * 60, left: minutes * 60, kind }); $("t-msg").textContent = "Ready when you are."; paint(); }
+  $("go").addEventListener("click", () => {
+    unlockSound();
+    if (timer.id) { tick(); stopTimer(); $("t-msg").textContent = "Paused."; }
+    else {
+      if (!timer.left) timer.left = timer.total;
+      timer.end = Date.now() + timer.left * 1000;
+      timer.id = setInterval(tick, 250);
+      $("t-msg").textContent = timer.kind === "focus" ? "Focus time." : "Take a breather.";
+    }
+    paint();
+  });
+  $("reset").addEventListener("click", () => setTimer(timer.total / 60, timer.kind));
+  document.querySelectorAll(".chip").forEach((chip) => chip.addEventListener("click", () => {
+    document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", c === chip));
+    setTimer(Number(chip.dataset.min), chip.dataset.kind);
+  }));
+  $("setcustom").addEventListener("click", () => {
+    const m = Math.round(Number($("custom").value));
+    if (!(m >= 1 && m <= 180)) { $("t-msg").textContent = "Pick a number from 1 to 180."; return; }
+    document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", "false"));
+    setTimer(m, "focus");
+  });
+
+  /* Flashcards */
+  let decks = read("studymate-decks", [{ name: "Sample: science", cards: [
+    { q: "Which part of the cell releases energy from food?", a: "The mitochondrion" },
+    { q: "What is the chemical symbol for sodium?", a: "Na" },
+    { q: "What is Newton's second law?", a: "Force equals mass times acceleration (F = ma)" },
+    { q: "How many planets are in our solar system?", a: "Eight" }
+  ] }]);
+  let current = 0, queue = [];
+  const deck = () => decks[current];
+  function showCard() {
+    $("flip").classList.remove("on");
+    const has = queue.length > 0;
+    const c = has ? deck().cards[queue[0]] : null;
+    $("front").textContent = c ? c.q : !deck() ? "Create a deck to begin." : deck().cards.length ? "Deck finished. Well done." : "This deck is empty. Add a card.";
+    $("back").textContent = c ? c.a : $("front").textContent;
+    $("again").disabled = $("gotit").disabled = !has;
+    $("progress").textContent = deck() && deck().cards.length ? queue.length + " left of " + deck().cards.length : "";
+  }
+  function restart(shuffle) {
+    queue = deck() ? deck().cards.map((_, i) => i) : [];
+    if (shuffle) for (let i = queue.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [queue[i], queue[j]] = [queue[j], queue[i]]; }
+    showCard();
+  }
+  function renderDecks() {
+    const pick = $("deck");
+    pick.textContent = "";
+    decks.forEach((d, i) => pick.add(new Option(d.name, i)));
+    current = Math.max(0, Math.min(current, decks.length - 1));
+    pick.selectedIndex = current;
+    const list = $("cardlist");
+    list.textContent = "";
+    if (!deck() || !deck().cards.length) list.append(el("p", { className: "empty", textContent: "No cards yet." }));
+    else deck().cards.forEach((c, i) => {
+      const del = el("button", { type: "button", className: "x", textContent: "✕", title: "Delete card" });
+      del.addEventListener("click", () => { deck().cards.splice(i, 1); saveDecks(); });
+      list.append(el("div", {}, el("span", { textContent: c.q }), el("span", { textContent: c.a }), del));
+    });
+    $("deldeck").disabled = !decks.length;
+  }
+  function saveDecks() { write("studymate-decks", decks); renderDecks(); restart(); }
+  $("deck").addEventListener("change", () => { disarm(); current = Number($("deck").value); renderDecks(); restart(); });
+  $("newdeck").addEventListener("submit", (e) => { e.preventDefault(); const name = $("deckname").value.trim(); if (!name) return; decks.push({ name, cards: [] }); current = decks.length - 1; e.target.reset(); saveDecks(); });
+  $("newcard").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const q = $("c-front").value.trim(), a = $("c-back").value.trim();
+    if (!q || !a) return;
+    if (!deck()) { decks.push({ name: "My deck", cards: [] }); current = 0; }
+    deck().cards.push({ q, a });
+    e.target.reset();
+    saveDecks();
+    $("c-front").focus();
+  });
+  let armed = 0;
+  const disarm = () => { clearTimeout(armed); armed = 0; $("deldeck").textContent = "Delete deck"; };
+  $("deldeck").addEventListener("click", () => {
+    if (!deck()) return;
+    if (!armed) { $("deldeck").textContent = "Press again to delete"; armed = setTimeout(disarm, 3000); return; }
+    disarm(); decks.splice(current, 1); current = 0; saveDecks();
+  });
+  $("flip").addEventListener("click", () => queue.length && $("flip").classList.toggle("on"));
+  $("gotit").addEventListener("click", () => { queue.shift(); showCard(); });
+  $("again").addEventListener("click", () => { queue.push(queue.shift()); showCard(); });
+  $("restart").addEventListener("click", () => restart(true));
+  document.addEventListener("keydown", (e) => {
+    if (e.code !== "Space" || $("v-flashcards").hidden || /INPUT|SELECT|TEXTAREA|BUTTON/.test(e.target.tagName)) return;
+    e.preventDefault(); $("flip").click();
+  });
+
+  /* Class grade and GPA */
+  const POINTS = { "A+": 4, A: 4, "A-": 3.7, "B+": 3.3, B: 3, "B-": 2.7, "C+": 2.3, C: 2, "C-": 1.7, "D+": 1.3, D: 1, "D-": .7, F: 0 };
+  let classRows = read("studymate-class", [{ n: "Homework", s: "92", w: "20" }, { n: "Quizzes", s: "85", w: "30" }, { n: "Tests", s: "78", w: "50" }]);
+  let gpaRows = read("studymate-gpa", [{ n: "Math", g: "B+", l: "0", c: "1" }, { n: "English", g: "A", l: "0.5", c: "1" }, { n: "Science", g: "A-", l: "0", c: "1" }]);
+  function classResult() {
+    let sum = 0, weight = 0;
+    classRows.forEach((r) => { const s = Number(r.s), w = Number(r.w); if (r.s !== "" && r.w !== "" && s >= 0 && w > 0) { sum += s * w; weight += w; } });
+    write("studymate-class", classRows);
+    if (!weight) { $("classres").textContent = ""; $("classnote").textContent = "Enter a score and a weight."; return; }
+    const avg = sum / weight;
+    $("classres").textContent = parseFloat(avg.toFixed(2)) + "% (" + (avg >= 90 ? "A" : avg >= 80 ? "B" : avg >= 70 ? "C" : avg >= 60 ? "D" : "F") + ")";
+    $("classnote").textContent = "Weights add up to " + parseFloat(weight.toFixed(2)) + "%." + (Math.abs(weight - 100) > .001 ? " This is your average across those categories only." : "");
+  }
+  function gpaResult() {
+    let plain = 0, heavy = 0, credits = 0;
+    gpaRows.forEach((r) => { const c = Number(r.c), p = POINTS[r.g]; if (c > 0) { credits += c; plain += p * c; heavy += (p ? p + Number(r.l) : 0) * c; } });
+    write("studymate-gpa", gpaRows);
+    $("gpares").textContent = credits ? (plain / credits).toFixed(2) + " unweighted · " + (heavy / credits).toFixed(2) + " weighted" : "";
+  }
+  function rows(box, list, fields, cls, result) {
+    box.textContent = "";
+    list.forEach((r, i) => {
+      const line = el("div", { className: "r " + cls });
+      fields.forEach(([key, label, options]) => {
+        const input2 = options ? el("select", { ariaLabel: label }) : el("input", { ariaLabel: label });
+        if (options) options.forEach(([text, value]) => input2.add(new Option(text, value)));
+        input2.value = r[key];
+        input2.addEventListener("input", () => { r[key] = input2.value; result(); });
+        line.append(input2);
+      });
+      const del = el("button", { type: "button", className: "x", textContent: "✕", title: "Remove" });
+      del.addEventListener("click", () => { list.splice(i, 1); rows(box, list, fields, cls, result); });
+      line.append(del);
+      box.append(line);
+    });
+    result();
+  }
+  const classFields = [["n", "Category"], ["s", "Score percent"], ["w", "Weight percent"]];
+  const gpaFields = [["n", "Class"], ["g", "Grade", Object.keys(POINTS).map((k) => [k, k])], ["l", "Level", [["Regular", "0"], ["Honors", "0.5"], ["AP / IB", "1"]]], ["c", "Credits"]];
+  const drawClass = () => rows($("classrows"), classRows, classFields, "cls", classResult);
+  const drawGpa = () => rows($("gparows"), gpaRows, gpaFields, "gpa", gpaResult);
+  $("addclass").addEventListener("click", () => { classRows.push({ n: "", s: "", w: "" }); drawClass(); });
+  $("addgpa").addEventListener("click", () => { gpaRows.push({ n: "", g: "A", l: "0", c: "1" }); drawGpa(); });
+
+  /* Formula sheet */
+  const SHEET = {
+    Algebra: [["Quadratic formula", "x = (−b ± √(b² − 4ac)) ÷ 2a"], ["Slope", "m = (y₂ − y₁) ÷ (x₂ − x₁)"], ["Slope-intercept line", "y = mx + b"], ["Point-slope line", "y − y₁ = m(x − x₁)"], ["Difference of squares", "a² − b² = (a − b)(a + b)"], ["Square of a sum", "(a + b)² = a² + 2ab + b²"], ["Exponent rules", "aᵐ · aⁿ = aᵐ⁺ⁿ and (aᵐ)ⁿ = aᵐⁿ"], ["Logarithm of a product", "log(xy) = log x + log y"]],
+    Geometry: [["Pythagorean theorem", "a² + b² = c²"], ["Triangle area", "A = ½bh"], ["Trapezoid area", "A = ½(b₁ + b₂)h"], ["Circle area and circumference", "A = πr²   C = 2πr"], ["Box volume", "V = lwh"], ["Cylinder volume and surface", "V = πr²h   S = 2πr² + 2πrh"], ["Cone volume", "V = ⅓πr²h"], ["Sphere volume and surface", "V = (4/3)πr³   S = 4πr²"], ["Distance between points", "d = √((x₂ − x₁)² + (y₂ − y₁)²)"], ["Midpoint", "((x₁ + x₂)/2, (y₁ + y₂)/2)"]],
+    Trigonometry: [["Sine, cosine, tangent", "sin = opp/hyp   cos = adj/hyp   tan = opp/adj"], ["Pythagorean identity", "sin²θ + cos²θ = 1"], ["Law of sines", "a/sin A = b/sin B = c/sin C"], ["Law of cosines", "c² = a² + b² − 2ab·cos C"], ["Degrees to radians", "radians = degrees × π/180"]],
+    Physics: [["Average speed", "v = d/t"], ["Acceleration", "a = (v − u)/t"], ["Final velocity", "v = u + at"], ["Displacement", "s = ut + ½at²"], ["Velocity without time", "v² = u² + 2as"], ["Newton's second law (force)", "F = ma"], ["Weight", "W = mg   (g ≈ 9.8 m/s²)"], ["Momentum", "p = mv"], ["Work and power", "W = Fd   P = W/t"], ["Kinetic energy", "KE = ½mv²"], ["Potential energy", "PE = mgh"], ["Ohm's law", "V = IR"], ["Wave speed", "v = fλ"], ["Density", "ρ = m/V"]],
+    Chemistry: [["Moles", "n = mass ÷ molar mass"], ["Avogadro's number", "6.022 × 10²³ particles per mole"], ["Molarity", "M = moles ÷ liters"], ["Dilution", "M₁V₁ = M₂V₂"], ["Ideal gas law", "PV = nRT   (R = 0.08206 L·atm/mol·K)"], ["Combined gas law", "P₁V₁/T₁ = P₂V₂/T₂"], ["pH", "pH = −log[H⁺]   pH + pOH = 14 (at 25 °C)"], ["Heat", "q = mcΔT"], ["Percent yield", "actual ÷ theoretical × 100"]],
+    Statistics: [["Mean", "sum ÷ count"], ["Range", "largest − smallest"], ["Probability", "favorable outcomes ÷ all outcomes"], ["Population standard deviation", "σ = √(Σ(x − μ)² ÷ N)"], ["Percent change", "(new − old) ÷ old × 100"], ["Permutations", "nPr = n! ÷ (n − r)!"], ["Combinations", "nCr = n! ÷ (r!(n − r)!)"]]
+  };
+  const groups = Object.entries(SHEET).map(([subject, list]) => {
+    const card = el("section", { className: "card" }, el("h2", { textContent: subject }));
+    const items = list.map(([name, f]) => {
+      const item = el("div", { className: "formula" }, el("small", { textContent: name }), el("code", { textContent: f }));
+      card.append(item);
+      return { item, words: (subject + " " + name + " " + f).toLowerCase() };
+    });
+    $("formulas").append(card);
+    return { card, items };
+  });
+  $("find").addEventListener("input", () => {
+    const q = $("find").value.trim().toLowerCase();
+    let shown = 0;
+    groups.forEach(({ card, items }) => {
+      let any = false;
+      items.forEach(({ item, words }) => { const hit = words.includes(q); item.hidden = !hit; any = any || hit; if (hit) shown++; });
+      card.hidden = !any;
+    });
+    $("nothing").hidden = shown > 0;
+  });
+
+  /* Calculator sub-tabs */
+  document.querySelectorAll("#calcCard [data-tab]").forEach((b) => b.addEventListener("click", () => {
+    document.querySelectorAll("#calcCard [data-tab]").forEach((x) => x.setAttribute("aria-selected", x === b));
+    document.querySelectorAll("#calcCard > section").forEach((s) => (s.hidden = s.id !== b.dataset.tab));
+    if (b.dataset.tab === "plot") draw();
+  }));
+
+  /* Home summary and page switching */
+  function summary() {
+    const h = new Date().getHours();
+    $("hello").textContent = h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+    $("date").textContent = new Date().toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" });
+    $("s-due").textContent = tasks.filter((t) => !t.done && t.due && daysUntil(t.due) <= 7).length;
+    $("s-focus").textContent = today().minutes;
+    $("s-cards").textContent = decks.reduce((n, d) => n + d.cards.length, 0);
+  }
+  const PAGES = ["home", "calculator", "planner", "timer", "flashcards", "grades", "formulas", "about"];
+  function route() {
+    const name = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
+    PAGES.forEach((p) => ($("v-" + p).hidden = p !== name));
+    document.querySelectorAll(".nav a").forEach((a) => { if (a.hash === "#" + name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+    scrollTo(0, 0);
+    const menu = document.querySelector(".nav"), here = menu.querySelector("[aria-current]");
+    menu.scrollLeft += here.getBoundingClientRect().left - menu.getBoundingClientRect().left - (menu.clientWidth - here.offsetWidth) / 2;
+    if (name === "home") summary();
+    if (name === "calculator") { if (!$("plot").hidden) draw(); else if (!$("calc").hidden && matchMedia("(pointer:fine)").matches) input.focus({ preventScroll: true }); }
+  }
+  addEventListener("hashchange", route);
+
+  /* Home cards open when clicked. Dragging or double-clicking to highlight text does not open them. */
+  let opening = 0;
+  document.querySelectorAll(".tool").forEach((card) => {
+    card.addEventListener("click", (e) => {
+      clearTimeout(opening);
+      const s = getSelection();
+      if (e.detail > 1 || (s && !s.isCollapsed && s.toString().trim() && s.containsNode(card, true))) return;
+      opening = setTimeout(() => { const t = getSelection(); if (!t || t.isCollapsed || !t.toString().trim()) location.hash = card.dataset.go; }, 260);
+    });
+    card.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); location.hash = card.dataset.go; } });
+  });
+
+  /* Highlighting text inside a flashcard or FAQ heading should not also click it. */
+  document.addEventListener("click", (e) => {
+    if (e.detail === 0) return;
+    const host = e.target.closest && e.target.closest("summary, #flip");
+    const sel = getSelection();
+    if (host && sel && !sel.isCollapsed && sel.toString().trim() && sel.containsNode(host, true)) { e.preventDefault(); e.stopImmediatePropagation(); }
+  }, true);
+
+  readFunctions(); quadratic(); system(); stats(); setKind(); grade();
+  renderTasks(); paint(); renderDecks(); restart(); drawClass(); drawGpa(); route();
+})();
+
+/* ---------- Constellation background ---------- */
+(() => {
+  const sky = $("sky"), ctx = sky.getContext("2d");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const mouse = { x: -9999, y: -9999 };
+  let W, H, stars = [];
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    W = innerWidth; H = innerHeight; sky.width = W * dpr; sky.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    stars = Array.from({ length: Math.floor(Math.min(90, W * H / 16000)) }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .18, vy: (Math.random() - .5) * .18, r: Math.random() * 1.3 + .5 }));
+  }
+  function link(a, b, reach, strength) {
+    const d = Math.hypot(a.x - b.x, a.y - b.y);
+    if (d >= reach) return;
+    ctx.strokeStyle = "rgba(0,0,0," + (strength * (1 - d / reach)).toFixed(3) + ")";
+    ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+  }
+  function frame() {
+    ctx.clearRect(0, 0, W, H); ctx.fillStyle = "#000";
+    stars.forEach((s, i) => {
+      s.x = (s.x + s.vx + W) % W; s.y = (s.y + s.vy + H) % H;
+      for (let j = i + 1; j < stars.length; j++) link(s, stars[j], 120, .45);
+      link(s, mouse, 160, .8);
+      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 6.283); ctx.fill();
+    });
+    if (!still) requestAnimationFrame(frame);
+  }
+  addEventListener("resize", () => { resize(); if (still) frame(); });
+  addEventListener("mousemove", (e) => { mouse.x = e.clientX; mouse.y = e.clientY; }, { passive: true });
+  resize(); frame();
+})();
+
+</script>
+</body>
+</html>
